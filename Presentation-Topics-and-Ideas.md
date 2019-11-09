@@ -3,7 +3,14 @@
 ## Breaking down the problem
 
 To develop a usable prototype as quickly as possible, we split the problem into smaller tasks and prioritized the most important points.
-The first prototype has a default user, a default team and default locations.
+
+Functionality of each prototype:
+
+1. Setting a vote and reseting the election
+1. Adding a new location
+1. Switching the election group
+1. Entering another group
+1. Adding a new group
 
 ## Mockup
 
@@ -20,3 +27,4 @@ According to [The State of the Octoverse](https://octoverse.github.com/) Flutter
 
 - Change `dynamic` `dataConvertedToJSON` to `Object`
 - Notification feature
+- Automatic election creation and end time
