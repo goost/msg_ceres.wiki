@@ -12,6 +12,10 @@ The first prototype has a default user, a default team and default locations.
 Flutter because of its cross-platform capabilities (Android, iOS and PWA).
 According to [The State of the Octoverse](https://octoverse.github.com/) Flutter had the third most contributors in the past year.
 
+## Implementation
+
+## Demo
+
 ## Project enhancements
 
 - Change `dynamic` `dataConvertedToJSON` to `Object`
