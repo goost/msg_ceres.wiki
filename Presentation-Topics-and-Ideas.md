@@ -1,7 +1,11 @@
+# msg Code&Create 2019: Meet Snack Go
+
 ## Breaking down the problem
 
 To develop a usable prototype as quickly as possible, we split the problem into smaller tasks and prioritized the most important points.
-The first prototype has a default user, a default team and default locations. 
+The first prototype has a default user, a default team and default locations.
+
+## Mockup
 
 ## Choice of Framework
 
