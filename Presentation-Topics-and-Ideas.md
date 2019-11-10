@@ -6,13 +6,19 @@ To develop a usable prototype as quickly as possible, we split the problem into 
 
 Functionality of each prototype:
 
-1. Setting a vote and reseting the election
+1. Setting a vote and resetting the election
 1. Adding a new location
 1. Switching the election group
 1. Entering another group
 1. Adding a new group
 
 ## Mockup
+
+First we had a more complicated design in mind with multiple views.
+We then settled on a design that is centered around the current election of the most recently chosen group.
+This simplified the implementation and we believe that the UX is also better.
+
+![Picture of mockup]()
 
 ## Choice of Framework
 
@@ -22,6 +28,8 @@ According to [The State of the Octoverse](https://octoverse.github.com/) Flutter
 ## Implementation
 
 ## Demo
+
+![Screenshot of application prototype]()
 
 ## Project enhancements
 
